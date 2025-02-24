@@ -1,2 +1,2 @@
-[Historias de usuario](https://github.com/DisakHK/TalenTracker/wiki/Historias-de-usuario.)
-[Pruebas de aceptación de la prueba](https://github.com/DisakHK/TalenTracker/wiki/Pruebas-de-aceptaci%C3%B3n-de-la-prueba)
+- [Historias de usuario](https://github.com/DisakHK/TalenTracker/wiki/Historias-de-usuario.)
+- [Pruebas de aceptación de la prueba](https://github.com/DisakHK/TalenTracker/wiki/Pruebas-de-aceptaci%C3%B3n-de-la-prueba)
