@@ -1,0 +1,1 @@
+[Historias de usuario](https://github.com/DisakHK/TalenTracker/wiki/Historias-de-usuario.)
