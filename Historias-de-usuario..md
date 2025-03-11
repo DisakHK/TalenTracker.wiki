@@ -1,3 +1,5 @@
+## **Sprint 1: Base del desarrollo**
+
 **HU 1: Completar formulario de registro**
 Descripción: Como candidato, quiero completar un formulario de registro para crear mi perfil en la plataforma.
 
@@ -63,7 +65,7 @@ La barra de progreso debe ser visible en la página de perfil del usuario.
 
 Responsables: Emanuel (diseño), Alejandro (implementación).
 
-**Sprint 2: Exploración, Aplicación y Gestión de Vacantes**
+## **Sprint 2: Exploración, Aplicación y Gestión de Vacantes**
 **HU 6: Buscar vacantes por filtros**
 Descripción: Como candidato, quiero buscar vacantes por filtros (industria, ubicación, modalidad) para encontrar oportunidades relevantes.
 
@@ -129,7 +131,7 @@ Si se deja un campo obligatorio vacío, el sistema debe mostrar una alerta: "Com
 
 Responsables: Alejandro (implementación), Emanuel (diseño).
 
-Sprint 3: Personalización, Reportes y Optimización
+## **Sprint 3: Personalización, Reportes y Optimización**
 **HU 11: Recibir notificaciones de vacantes recomendadas**
 Descripción: Como candidato, quiero recibir notificaciones de vacantes recomendadas basadas en mis preferencias.
 
