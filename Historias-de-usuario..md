@@ -1,6 +1,5 @@
-## **Sprint 1: Registro, Perfilamiento y Publicación de Vacantes**
-
-**HU 1: Como candidato, quiero completar un formulario de registro para crear mi perfil en la plataforma.**
+**HU 1: Completar formulario de registro**
+Descripción: Como candidato, quiero completar un formulario de registro para crear mi perfil en la plataforma.
 
 Condiciones de Aceptación:
 
@@ -12,12 +11,10 @@ El formulario debe incluir campos básicos: nombre, correo electrónico, contras
 
 Responsables: Emanuel (diseño), Alejandro (implementación).
 
-Fecha Estimada: Semana 1
-****
+**HU 2: Responder preguntas de progressive profiling**
+**Descripción: Como candidato, quiero responder preguntas de progressive profiling para que el sistema conozca mis preferencias futuras.**
 
-**HU 2: Como candidato, quiero responder preguntas de progressive profiling para que el sistema conozca mis preferencias futuras.**
-
-**Condiciones de Aceptación:**
+Condiciones de Aceptación:
 
 Las preguntas deben ser no invasivas y mostrarse de manera gradual (máximo 3 preguntas por sesión).
 
@@ -25,12 +22,10 @@ El sistema debe guardar las respuestas automáticamente, incluso si el usuario n
 
 Si el usuario no responde una pregunta obligatoria, el sistema debe mostrar una alerta: "Esta pregunta es obligatoria para continuar".
 
-**Responsables: **Jean (diseño de preguntas), Daniel (implementación).
+Responsables: Jean (diseño de preguntas), Daniel (implementación).
 
-**Fecha Estimada:** Semana 2.
-****
-
-**HU 3: Como candidato, quiero subir mi currículum actualizado para que los empleadores puedan ver mi experiencia.**
+**HU 3: Subir currículum actualizado**
+**Descripción: Como candidato, quiero subir mi currículum actualizado para que los empleadores puedan ver mi experiencia.**
 
 Condiciones de Aceptación:
 
@@ -42,10 +37,8 @@ El sistema debe permitir la actualización del currículum en cualquier momento.
 
 Responsables: Alejandro (implementación), Emanuel (diseño de interfaz).
 
-Fecha Estimada: Semana 3.
-****
-
-**HU NF 4: Como administrador, quiero que el sistema almacene los datos de los candidatos en una base de datos de grafos para modelar relaciones complejas.**
+**HU NF 4: Almacenar datos de candidatos en base de datos de grafos**
+Descripción: Como administrador, quiero que el sistema almacene los datos de los candidatos en una base de datos de grafos para modelar relaciones complejas.
 
 Condiciones de Aceptación:
 
@@ -57,10 +50,8 @@ La base de datos debe estar integrada con el backend del sistema.
 
 Responsables: Jean (base de datos), Daniel (integración).
 
-Fecha Estimada: Semana 4.
-****
-
-**HU 5: Como candidato, quiero ver una barra de progreso que indique cuánto he completado mi perfil.**
+**HU 5: Ver barra de progreso de perfil**
+Descripción: Como candidato, quiero ver una barra de progreso que indique cuánto he completado mi perfil.
 
 Condiciones de Aceptación:
 
@@ -72,12 +63,9 @@ La barra de progreso debe ser visible en la página de perfil del usuario.
 
 Responsables: Emanuel (diseño), Alejandro (implementación).
 
-Fecha Estimada: Semana 4.
-****
-
-## **Sprint 2: Exploración, Aplicación y Gestión de Vacantes**
-
-**HU 6: Como candidato, quiero buscar vacantes por filtros (industria, ubicación, modalidad) para encontrar oportunidades relevantes.**
+**Sprint 2: Exploración, Aplicación y Gestión de Vacantes**
+**HU 6: Buscar vacantes por filtros**
+Descripción: Como candidato, quiero buscar vacantes por filtros (industria, ubicación, modalidad) para encontrar oportunidades relevantes.
 
 Condiciones de Aceptación:
 
@@ -89,10 +77,8 @@ Los resultados deben cargarse en menos de 3 segundos.
 
 Responsables: Emanuel (diseño), Alejandro (implementación).
 
-Fecha Estimada: Semana 5.
-****
-
-**HU 7: Como candidato, quiero dar "likes" a vacantes sugeridas para que el sistema aprenda mis preferencias.**
+**HU 7: Dar "likes" a vacantes sugeridas**
+Descripción: Como candidato, quiero dar "likes" a vacantes sugeridas para que el sistema aprenda mis preferencias.
 
 Condiciones de Aceptación:
 
@@ -104,10 +90,8 @@ Los "likes" deben ser accesibles desde una sección de "Favoritos".
 
 Responsables: Daniel (implementación), Jean (base de datos).
 
-Fecha Estimada: Semana 6.
-****
-
-**HU 8: Como candidato, quiero aplicar a una vacante directamente desde la plataforma.**
+**HU 8: Aplicar a vacantes**
+Descripción: Como candidato, quiero aplicar a una vacante directamente desde la plataforma.
 
 Condiciones de Aceptación:
 
@@ -119,10 +103,8 @@ Después de aplicar, el sistema debe mostrar un mensaje de confirmación: "Postu
 
 Responsables: Alejandro (implementación), Emanuel (diseño).
 
-Fecha Estimada: Semana 6.
-****
-
-**HU 9: Como empleador, quiero publicar una nueva vacante para atraer candidatos.**
+**HU 9: Publicar vacantes**
+Descripción: Como empleador, quiero publicar una nueva vacante para atraer candidatos.
 
 Condiciones de Aceptación:
 
@@ -134,10 +116,8 @@ La vacante debe estar visible en la plataforma inmediatamente después de su pub
 
 Responsables: Alejandro (implementación), Emanuel (diseño).
 
-Fecha Estimada: Semana 7.
-****
-
-**HU 10: Como empleador, quiero editar los detalles de una vacante existente.**
+**HU 10: Editar detalles de vacantes**
+Descripción: Como empleador, quiero editar los detalles de una vacante existente.
 
 Condiciones de Aceptación:
 
@@ -149,12 +129,9 @@ Si se deja un campo obligatorio vacío, el sistema debe mostrar una alerta: "Com
 
 Responsables: Alejandro (implementación), Emanuel (diseño).
 
-Fecha Estimada: Semana 7.
-****
-
-## Sprint 3: Personalización, Reportes y Optimización
-
-**HU 11: Como candidato, quiero recibir notificaciones de vacantes recomendadas basadas en mis preferencias.**
+Sprint 3: Personalización, Reportes y Optimización
+**HU 11: Recibir notificaciones de vacantes recomendadas**
+Descripción: Como candidato, quiero recibir notificaciones de vacantes recomendadas basadas en mis preferencias.
 
 Condiciones de Aceptación:
 
@@ -166,10 +143,8 @@ El usuario debe poder desactivar las notificaciones en cualquier momento.
 
 Responsables: Daniel (algoritmo de recomendación), Emanuel (diseño de notificaciones).
 
-Fecha Estimada: Semana 8.
-****
-
-**HU 12: Como candidato, quiero ver un historial de mis postulaciones para revisar mi actividad.**
+**HU 12: Ver historial de postulaciones**
+Descripción: Como candidato, quiero ver un historial de mis postulaciones para revisar mi actividad.
 
 Condiciones de Aceptación:
 
@@ -181,10 +156,8 @@ El historial debe ser accesible desde el perfil del usuario.
 
 Responsables: Alejandro (implementación), Emanuel (diseño).
 
-Fecha Estimada: Semana 8.
-****
-
-**HU NF 13: Como administrador, quiero generar reportes de engagement para monitorear la actividad de los usuarios.**
+**HU NF 13: Generar reportes de engagement**
+Descripción: Como administrador, quiero generar reportes de engagement para monitorear la actividad de los usuarios.
 
 Condiciones de Aceptación:
 
@@ -196,10 +169,8 @@ El sistema debe permitir filtrar los reportes por fecha.
 
 Responsables: Jean (base de datos), Alejandro (implementación).
 
-Fecha Estimada: Semana 9.
-****
-
-**HU 14: Como empleador, quiero recibir recomendaciones de candidatos ideales para mis vacantes.**
+**HU 14: Recibir recomendaciones de candidatos ideales**
+Descripción: Como empleador, quiero recibir recomendaciones de candidatos ideales para mis vacantes.
 
 Condiciones de Aceptación:
 
@@ -211,10 +182,8 @@ Si no hay candidatos ideales, el sistema debe mostrar un mensaje: "No se encontr
 
 Responsables: Daniel (algoritmo de recomendación), Jean (base de datos).
 
-Fecha Estimada: Semana 9.
-****
-
-**HU 15: Como candidato, quiero configurar mis preferencias de empleo (remoto, presencial, etc.) para recibir recomendaciones más personalizadas.**
+**HU 15: Configurar preferencias de empleo**
+Descripción: Como candidato, quiero configurar mis preferencias de empleo (remoto, presencial, etc.) para recibir recomendaciones más personalizadas.
 
 Condiciones de Aceptación:
 
@@ -226,10 +195,8 @@ Las preferencias deben reflejarse en las recomendaciones de vacantes.
 
 Responsables: Emanuel (diseño), Alejandro (implementación).
 
-Fecha Estimada: Semana 10.
-****
-
-**HU NF 16: Como administrador, quiero monitorear la actividad de los usuarios en tiempo real.**
+**HU NF 16: Monitorear actividad de usuarios en tiempo real**
+Descripción: Como administrador, quiero monitorear la actividad de los usuarios en tiempo real.
 
 Condiciones de Aceptación:
 
@@ -241,10 +208,8 @@ El administrador debe poder acceder a un panel de control con estas métricas.
 
 Responsables: Jean (base de datos), Daniel (implementación).
 
-Fecha Estimada: Semana 10.
-****
-
-**HU 17: Como candidato, quiero ver una lista de vacantes que he guardado como favoritas.**
+**HU 17: Ver lista de vacantes favoritas**
+Descripción: Como candidato, quiero ver una lista de vacantes que he guardado como favoritas.
 
 Condiciones de Aceptación:
 
@@ -256,10 +221,8 @@ El usuario debe poder eliminar vacantes de la lista de favoritos.
 
 Responsables: Emanuel (diseño), Alejandro (implementación).
 
-Fecha Estimada: Semana 10.
-****
-
-**HU 18: Como empleador, quiero ver un resumen de las postulaciones recibidas para cada vacante.**
+**HU 18: Ver resumen de postulaciones recibidas**
+Descripción: Como empleador, quiero ver un resumen de las postulaciones recibidas para cada vacante.
 
 Condiciones de Aceptación:
 
@@ -271,10 +234,8 @@ El empleador debe poder filtrar las postulaciones por fecha o estado.
 
 Responsables: Alejandro (implementación), Emanuel (diseño).
 
-Fecha Estimada: Semana 10.
-****
-
-**HU NF 19: Como administrador, quiero resolver problemas técnicos reportados por los usuarios.**
+**HU NF 19: Resolver problemas técnicos reportados**
+Descripción: Como administrador, quiero resolver problemas técnicos reportados por los usuarios.
 
 Condiciones de Aceptación:
 
@@ -286,10 +247,8 @@ El administrador debe poder marcar los problemas como "Resueltos" o "En progreso
 
 Responsables: Jean (base de datos), Alejandro (implementación).
 
-Fecha Estimada: Semana 10.
-****
-
-**HU 20: Como candidato, quiero recibir un resumen semanal de vacantes recomendadas por correo electrónico.**
+**HU 20: Recibir resumen semanal de vacantes recomendadas**
+Descripción: Como candidato, quiero recibir un resumen semanal de vacantes recomendadas por correo electrónico.
 
 Condiciones de Aceptación:
 
@@ -300,5 +259,3 @@ El usuario debe poder desactivar el resumen semanal en cualquier momento.
 Si no hay vacantes recomendadas, el correo debe mostrar un mensaje: "No hay nuevas recomendaciones esta semana".
 
 Responsables: Daniel (algoritmo de recomendación), Emanuel (diseño de correos).
-
-Fecha Estimada: Semana 10.
